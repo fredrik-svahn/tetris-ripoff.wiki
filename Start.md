@@ -1,6 +1,6 @@
 This wiki is split into multiple parts:
 
-* [Game rules](rules)
+* [Game rules](Game-rules)
 * [Interface and GUI](interface)
 * [Systems](systems)
   * [Rendering system](rendering-system)
