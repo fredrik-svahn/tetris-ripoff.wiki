@@ -1,1 +1,1 @@
-These are the rules of the game.
+When you start the game, you start with an empty board and 0 score. A randomly generated piece slowly floats towards the bottom and you can change where the piece will land by using the left and right arrows on the keyboard. 
